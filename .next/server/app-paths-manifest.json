@@ -1,8 +1,21 @@
 {
-  "/page": "app/page.js",
+  "/(auth)/forgot-password/page": "app/(auth)/forgot-password/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
   "/(auth)/register/page": "app/(auth)/register/page.js",
+  "/(auth)/reset-password/page": "app/(auth)/reset-password/page.js",
+  "/(dashboard)/budget/page": "app/(dashboard)/budget/page.js",
   "/(dashboard)/chat/page": "app/(dashboard)/chat/page.js",
-  "/(dashboard)/profile/page": "app/(dashboard)/profile/page.js",
+  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js",
   "/(dashboard)/expenses/page": "app/(dashboard)/expenses/page.js",
-  "/(dashboard)/settings/page": "app/(dashboard)/settings/page.js"
+  "/(dashboard)/hotels/page": "app/(dashboard)/hotels/page.js",
+  "/(dashboard)/packing/page": "app/(dashboard)/packing/page.js",
+  "/(dashboard)/profile/page": "app/(dashboard)/profile/page.js",
+  "/(dashboard)/risk/page": "app/(dashboard)/risk/page.js",
+  "/(dashboard)/settings/page": "app/(dashboard)/settings/page.js",
+  "/(dashboard)/trips/[tripId]/page": "app/(dashboard)/trips/[tripId]/page.js",
+  "/(dashboard)/trips/new/page": "app/(dashboard)/trips/new/page.js",
+  "/(dashboard)/trips/page": "app/(dashboard)/trips/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js"
 }

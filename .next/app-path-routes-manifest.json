@@ -1,0 +1,21 @@
+{
+  "/(auth)/forgot-password/page": "/forgot-password",
+  "/(auth)/login/page": "/login",
+  "/(auth)/register/page": "/register",
+  "/(auth)/reset-password/page": "/reset-password",
+  "/(dashboard)/budget/page": "/budget",
+  "/(dashboard)/chat/page": "/chat",
+  "/(dashboard)/dashboard/page": "/dashboard",
+  "/(dashboard)/expenses/page": "/expenses",
+  "/(dashboard)/hotels/page": "/hotels",
+  "/(dashboard)/packing/page": "/packing",
+  "/(dashboard)/profile/page": "/profile",
+  "/(dashboard)/risk/page": "/risk",
+  "/(dashboard)/settings/page": "/settings",
+  "/(dashboard)/trips/[tripId]/page": "/trips/[tripId]",
+  "/(dashboard)/trips/new/page": "/trips/new",
+  "/(dashboard)/trips/page": "/trips",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/page": "/"
+}
