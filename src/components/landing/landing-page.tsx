@@ -120,7 +120,7 @@ export function LandingPage() {
                 AI travel workspace
               </Badge>
               <h1 className="text-balance text-5xl font-semibold tracking-normal sm:text-6xl lg:text-7xl">
-                Trao AI
+  AI Travel Planner   
               </h1>
               <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-100">
                 Plan trips with agentic itinerary generation, hotel reasoning,

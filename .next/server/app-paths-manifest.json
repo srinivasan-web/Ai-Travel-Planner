@@ -1,9 +1,8 @@
 {
   "/page": "app/page.js",
-  "/(dashboard)/risk/page": "app/(dashboard)/risk/page.js",
+  "/(auth)/register/page": "app/(auth)/register/page.js",
   "/(dashboard)/chat/page": "app/(dashboard)/chat/page.js",
   "/(dashboard)/profile/page": "app/(dashboard)/profile/page.js",
   "/(dashboard)/expenses/page": "app/(dashboard)/expenses/page.js",
-  "/(dashboard)/settings/page": "app/(dashboard)/settings/page.js",
-  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js"
+  "/(dashboard)/settings/page": "app/(dashboard)/settings/page.js"
 }
